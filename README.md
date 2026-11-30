@@ -10,7 +10,9 @@ Dragon Crystal DX keeps the original game intact and adds:
 * a **message log** in the inventory: the game keeps the last 14 messages and you can scroll through them;
 * a choice of mode at the start of each game: **EASY** for players who never made it to floor 30,
   **NORMAL**, or **HARD**, where death is final;
-* on Game Gear, **START opens the inventory**, like in most Game Gear games.
+* on Game Gear, **START opens the inventory**, like in most Game Gear games;
+* on Master System, the title screen logo is animated again (the Game Gear version cycles its colours;
+  DX gives it a plasma).
 
 ### Game Gear
 
@@ -26,7 +28,7 @@ Dragon Crystal DX keeps the original game intact and adds:
 | | |
 |:-:|:-:|
 | ![Title](screenshots/sms/title.png) | ![Mode select](screenshots/sms/mode_select.png) |
-| Title screen (unchanged) | New: EASY, NORMAL or HARD |
+| New: the title logo is animated again | New: EASY, NORMAL or HARD |
 | ![In game](screenshots/sms/ingame.png) | ![Inventory and message log](screenshots/sms/inventory.png) |
 | In game | Inventory (button 1), with the new message log |
 
